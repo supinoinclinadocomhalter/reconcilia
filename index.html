@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reconcilia - O Presente Certo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Reconcilia</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#produtos">Presentes</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="cart.html" id="cart-link">Carrinho (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+            <div class="theme-switcher">
+                <span>Modo Amor</span>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>A briga valeu a pena.</h1>
+                <p>Encontre o presente perfeito para fazer as pazes.</p>
+            </div>
+        </section>
+
+        <section id="como-funciona" class="container steps">
+            <h2>Como funciona?</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <h3>1. Qual foi o motivo?</h3>
+                    <p>Selecione o tipo de briga para vermos as melhores sugestões.</p>
+                </div>
+                <div class="step">
+                    <h3>2. Escolha o presente</h3>
+                    <p>Navegue por nossas coleções selecionadas para reconciliação.</p>
+                </div>
+                <div class="step">
+                    <h3>3. Faça as pazes</h3>
+                    <p>Receba em casa e prepare a surpresa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="produtos" class="container">
+            <h2>Nossas Sugestões</h2>
+            
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="filter-category">Motivo da Briga:</label>
+                    <select id="filter-category">
+                        <option value="todos">Todos</option>
+                        <option value="ciumes">Ciúmes ("Pisei na bola")</option>
+                        <option value="esquecimento">Esquecimento ("Data importante")</option>
+                        <option value="teimosia">Teimosia ("Só para quebrar o gelo")</option>
+                        <option value="financeiro">Financeiro ("Desculpa pelo gasto")</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filter-price">Faixa de Preço:</label>
+                    <select id="filter-price">
+                        <option value="todos">Todos</option>
+                        <option value="100">Até R$100</option>
+                        <option value="300">Até R$300</option>
+                        <option value="500">Mais de R$300</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <input type="text" id="filter-search" placeholder="Buscar por nome...">
+                </div>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Reconcilia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
